@@ -1,16 +1,32 @@
-## Hi there 👋
+# Ahmed Ismail
 
-<!--
-**ahmedismail-96/ahmedismail-96** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Enterprise Systems & Integration | Applied AI & Automation**
 
-Here are some ideas to get you started:
+I work on enterprise systems, ERP integrations and AI-assisted
+software delivery, transforming operational requirements into
+tested, production-ready solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical experience
+
+- ERP implementation and technical solution design
+- Odoo 17 and API integrations
+- AI-assisted software development
+- Git, GitHub and software delivery lifecycle
+- Workflow automation and multi-agent systems
+- SQL, Power BI and data modeling
+- Staging validation, deployment and root-cause analysis
+
+## Current focus
+
+Developing deeper expertise in Python, AI engineering,
+software architecture and enterprise integration.
+
+## Education
+
+American University in Cairo — BBA in Business Administration
+(Management of Information Technology concentration) and BA
+in Psychology, both Cum Laude.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/ahmed-ismail-904538a9/)
